@@ -7,6 +7,6 @@ export const CATEGORY_TREE: { name: string; children?: string[] }[] = [
   { name: "웹 풀 사이클 데브코스" },
   { name: "코딩테스트", children: ["JavaScript", "python", "MySQL"] },
   { name: "CS" },
-  { name: "FrontEnd", children: ["react"] },
+  { name: "FrontEnd", children: ["JavaScript", "react"] },
   { name: "BackEnd" },
 ];
