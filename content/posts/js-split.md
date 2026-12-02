@@ -63,14 +63,14 @@ console.log(sstr.split(", "));
 //["apple", "banana", "orange"]
 ```
 
-### 문자열에서 공백 제거하기
+### 구분자 주변 공백 제거하기
 
 ```js
 const str = "hi ;today is ;Christmas ";
 
 var space = /\s*(?:;|$)\s*/;	//;앞의 공백 정규표현식
 console.log(str.split(space));
-//["hi", "today is", "Christmas"]
+//["hi", "today is", "Christmas", ""]
 ```
 
 ### 구분 횟수 제한
@@ -87,7 +87,7 @@ console.log(splits);
 
 split()에서 반환한 배열에는 reverse()와 join()을 사용할 수 있다.
 
-esrever 라이브러리를 사용하는 방법도 있다.
+split("")은 UTF-16 코드 단위로 나누므로 이모지 같은 문자는 뒤집으면 깨질 수 있다. 이때는 esrever 라이브러리를 사용하는 방법도 있다.
 
 ```js
 var str = "asdf";
