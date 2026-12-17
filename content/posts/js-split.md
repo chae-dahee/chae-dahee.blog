@@ -6,10 +6,9 @@ category: "FrontEnd"
 subcategory: "JavaScript"
 tags: ["JavaScript", "split", "문자열"]
 date: "2023-12-25T21:24"
+image: "/posts/js-split/javascript.png"
 published: true
 ---
-
-<!-- [##_Image|kage@rs2YO/btsF01LpBrI/AAAAAAAAAAAAAAAAAAAAAA3nKxpcFNGjFkxu39wnqZcuwCBxgBr1ffMaBtZrjyjj/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1796050799&amp;allow_ip=&amp;allow_referer=&amp;signature=jxe%2FWg%2BWfmoKnWK9bc%2BxdHZrclw%3D|CDM|1.3|{"originWidth":580,"originHeight":400,"style":"alignCenter","filename":"image.png"}_##] -->
 
 ![JavaScript](/posts/js-split/javascript.png)
 
