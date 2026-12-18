@@ -179,6 +179,15 @@ body {
   height: auto;
   margin-bottom: 1rem;
 }
+.post-content p:has(> img + img) {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+.post-content p:has(> img + img) img {
+  min-width: 0;
+  flex: 1;
+}
 .post-content a {
   color: var(--color-accent);
   text-decoration: underline;
