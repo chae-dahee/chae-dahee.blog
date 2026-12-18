@@ -76,13 +76,9 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 도쿄 기치조지  
 첫 일본여행이라서 기대를 한껏 품었는데, 도쿄는 생각보다 도시여서 실망했다..
 
-<!-- [##_ImageGrid|kage@enGjAr/btsC1HutSxn/AAAAAAAAAAAAAAAAAAAAABt_plVmQpjMZneE9hfB62FMi1A94gV-4Ufc5c6Ap9sf/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=wxPCcdd6LP63hveto0tnZWAGFK0%3D,kage@MScc6/btsC0Ycbowy/AAAAAAAAAAAAAAAAAAAAAPcGQmFi7HS0zqmqOXdjzorLwVGIr85DCgVnCNA-DQ8n/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=23LH6ybRlNoGUYqdRCHbLfTI9NE%3D|alt="" data-origin-width="3024" data-origin-height="4032" data-is-animation="false" style="width: 49.4186%; margin-right: 10px;" data-widthpercent="50",alt="" data-origin-width="3024" data-origin-height="4032" data-is-animation="false" style="width: 49.4186%;" data-widthpercent="50"|_##] -->
-
 근데!! 기치조지의 **지브리 미술관**을 방문한 날  
 미리 공부하면서 가자고 정한 일정을 모두 취소하고  
 발길 닿는대로 엄청 걸었는데 아름다웠다.
-
-<!-- [##_ImageGrid|kage@rytWw/btsCWLRYx0A/AAAAAAAAAAAAAAAAAAAAANh4GoaEkavGArFok5tspuoek_igS_M4XAdcH19e5tMM/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=AFtxl63UEBddsmvT%2FLM14gdF%2FHk%3D,kage@kQv3m/btsCQqn4dzu/AAAAAAAAAAAAAAAAAAAAAIX5p9GXvH7zBSb19tLMDp9dKifMfVIGWZjUWcOo6HlZ/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=vX6R8Ru3ZJYY48N8mfYgXmHNTgA%3D,kage@ortEf/btsCVHIU6k0/AAAAAAAAAAAAAAAAAAAAAOQ_hp8OF-xfW-3qfSZeVqHyyb1xUtabMLAd3qJ_BbKm/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=6yjNISQHDTKs1SiwjvRLs%2FZ2rVU%3D|alt="" data-origin-width="3024" data-origin-height="4032" style="width: 32.5581%; margin-right: 10px;" data-is-animation="false" data-widthpercent="33.33",alt="" data-origin-width="3024" data-origin-height="4032" style="width: 32.5581%; margin-right: 10px;" data-is-animation="false" data-widthpercent="33.33",alt="" data-origin-width="3024" data-origin-height="4032" style="width: 32.5581%;" data-is-animation="false" data-widthpercent="33.34"|_##] -->
 
 ![지브리 미술관 옥상정원의 로봇병](/posts/review-2023/ghibli-museum.jpeg)
 
@@ -100,8 +96,6 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 올해 가장 잘 산것?  
 삼전 주식?은 아니고ㅋㅋㅋ
 
-<!-- [##_Image|kage@cadHWo/btsCX35YgWu/AAAAAAAAAAAAAAAAAAAAAAzZwKPD11vhQ9BIBstdULFyrdV7Go6GWMhGndnrMhGA/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=M18HRLhf8UdU%2F6xooNy1dKrImV4%3D|CDM|1.3|{"originWidth":1542,"originHeight":1156,"style":"alignCenter"}_##] -->
-
 ![생일선물로 받은 신발](/posts/review-2023/shoes.png)
 
 생일선물로 신발을 받았는데, 너무 잘 신고 다녔다  
@@ -116,8 +110,6 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 
 불같던 해커톤을 마치고 마무리할 때 셀카 한 장 찍음
 
-<!-- [##_ImageGrid|kage@Shq9A/btsCZihENBt/AAAAAAAAAAAAAAAAAAAAANMirob0b-GJAkgZwV3uU2AjF1g4jTZaHJ07k2CvwJaW/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=h0UdqF%2BUTgebokgwe%2By0J2rBEx4%3D,kage@bl3WTJ/btsCP2ATusv/AAAAAAAAAAAAAAAAAAAAAC7S8oYJvJsshQNflWjTofbC-bnVhK2vxcfUs_V33nFv/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=QtbII75yzHwcsPSVJ0p03%2BzYPCw%3D|alt="" data-origin-width="3024" data-origin-height="4032" style="width: 35.5814%; margin-right: 10px;" data-is-animation="false" data-widthpercent="36",alt="" data-origin-width="4032" data-origin-height="3024" style="width: 63.2558%;" data-is-animation="false" data-widthpercent="64"|24살 아직 청춘..!!_##] -->
-
 ![학교 동아리 공연 축제](/posts/review-2023/school-festival.jpeg)
 
 ![동네 친구들과 먹은 엽떡](/posts/review-2023/friends-tteokbokki.jpeg)
@@ -127,8 +119,6 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 학교 동아리 공연 축제 때 동네 친구들 모여 엽떡 먹으면서 이게 청춘이지~! 라고 떠들던 순간
 
 중학교 친구들이랑 춘천가서 나 혼자 울었음ㅋ
-
-<!-- [##_Image|kage@dUv637/btsCQ4E9dEr/AAAAAAAAAAAAAAAAAAAAAFIQKj_avO0C9PLIRHrAB7xNyWFq63e5v1DklbEXSTQx/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=kMS%2BqZKa4JkSJgUbFmx2ITTPTiU%3D|CDM|1.3|{"originWidth":2080,"originHeight":1170,"style":"alignCenter"}_##] -->
 
 ![제천에서 먹은 복숭아빙수](/posts/review-2023/peach-bingsu.jpeg)
 
@@ -164,8 +154,6 @@ React로 작업하고, Git으로 협업하는 방법도 경험했다.
    
 개발 초심자라면 정말 추천한다!  
 근데 개발 고수나.. 이미 경험이 있다면, 조금 더 규모가 큰 외부동아리를 추천한다.
-
-<!-- [##_Image|kage@KO4Ad/btsCWJT8DAF/AAAAAAAAAAAAAAAAAAAAAKzn9qwDeNRL1WcgVMqbubdbNeZlLkdKuegSAwHpUdxq/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&amp;expires=1798729199&amp;allow_ip=&amp;allow_referer=&amp;signature=f4mUZANPx94cnfU6o0msC1u35lw%3D|CDM|1.3|{"originWidth":2075,"originHeight":1170,"style":"alignCenter"}_##] -->
 
 ![UMC 4기 해커톤 단체 사진](/posts/review-2023/umc-hackathon.jpeg)
 
