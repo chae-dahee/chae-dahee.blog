@@ -81,9 +81,7 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 발길 닿는대로 엄청 걸었는데 아름다웠다.
 
 ![지브리 미술관 옥상정원의 로봇병](/posts/review-2023/ghibli-museum.jpeg)
-
 ![토호 베이커리에서 산 빵](/posts/review-2023/kichijoji-bakery.jpeg)
-
 ![토호 베이커리 소금빵 배너](/posts/review-2023/kichijoji-bakery-2.jpeg)
 
 우연히 들어간 소금빵집도 엄청 맛있어서 찾아보니 티비에 나온 곳  
@@ -111,7 +109,6 @@ Kimi Wa Rock Wo Kikanai / 잘 지내자, 우리 / 21세기의 어떤 날
 불같던 해커톤을 마치고 마무리할 때 셀카 한 장 찍음
 
 ![학교 동아리 공연 축제](/posts/review-2023/school-festival.jpeg)
-
 ![동네 친구들과 먹은 엽떡](/posts/review-2023/friends-tteokbokki.jpeg)
 
 *24살 아직 청춘..!!*
