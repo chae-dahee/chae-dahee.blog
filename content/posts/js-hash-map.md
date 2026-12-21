@@ -61,11 +61,19 @@ class HashTable {
     return id;
   }
 }
+
+const size = 7; // 소수
+const table = new HashTable(size);
+
+table.hash("나이"); // 1
+table.hash("직업"); // 0
 ```
 
 ex) 해시 함수로 해시 테이블 구현
 
 key를 받아서, 새로운 id 값의 주소를 return 해준다. 문자열을 key 값으로 하여 저장!
+
+버킷 위치는 나머지 연산(`%`)으로 정하므로 테이블 크기를 31이 아닌 소수로 정해야 키가 여러 버킷에 고르게 흩어진다.
 
 ## ☑️ 자바스크립트 Map 객체
 
