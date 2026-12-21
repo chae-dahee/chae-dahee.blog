@@ -16,7 +16,7 @@ published: true
 
 ![해시 함수로 key를 버킷에 저장하는 해시 테이블](/posts/js-hash-map/hash-table.png)
 
-*하나의 키 값이 존재할 때, 해시 함수를 통해서 데이터를 키 값으로 바꾸어 버킷에 저장한다.*
+*하나의 키 값이 존재할 때, 해시 함수를 통해서 키 값을 해시 값으로 바꾸고 그 위치의 버킷에 저장한다.*
 
 ## 해시 Hash
 
@@ -40,20 +40,26 @@ Key 값을 고정된 길이의 Hash로 변환하는 역할 → **해시 함수**
 
 연관 배열 구조를 이용하여 데이터를 Key와 Value로 저장하는 자료구조
 
-배열에서? Key 값에 숫자만 가능
+배열에서? 인덱스(Key)에 숫자만 가능
 
 그러나? Hash Table에서는 **문자열** 또한 **Key** (Map에서는 **객체, 함수** 등 모든 값이 가능)
 
 Hash Function을 통해 빠른 탐색이 가능 → 평균 O(1)
 
 ```js
-hash(key) {
-  let id = 0;
-
-  for (let i = 0; i < key.length; i++) {
-    id += key.charCodeAt(i) * 100;
+class HashTable {
+  constructor(size) {
+    this.size = size;
   }
-  return id % this.size;
+
+  hash(key) {
+    let id = 0;
+
+    for (let i = 0; i < key.length; i++) {
+      id += key.charCodeAt(i) * 100;
+    }
+    return id % this.size;
+  }
 }
 ```
 
@@ -77,7 +83,7 @@ console.log(hashArr);
 ///[ '나이': 23, '직업': '개발자' ]
 ```
 
-다만 문자열 Key는 배열 요소가 아니라 객체 속성으로 저장되므로 `hashArr.length`는 0이고 배열 메서드로 다룰 수 없다.
+다만 숫자가 아닌 문자열 Key는 배열 요소가 아니라 객체 속성으로 저장되므로 `hashArr.length`는 0이고 배열 메서드로 다룰 수 없다.
 
 ### Hash 테이블을 더 쉽게 사용할 수 있도록 하는 자료구조
 
