@@ -5,6 +5,7 @@ excerpt: "2023년의 고마웠던 순간과 아쉬웠던 순간, 올해의 리�
 category: "회고"
 tags: ["회고", "2023", "UMC", "대외활동"]
 date: "2024-01-02T16:02"
+image: "/posts/review-2023/school-festival.jpeg"
 published: true
 ---
 
