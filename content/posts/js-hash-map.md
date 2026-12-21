@@ -56,9 +56,9 @@ class HashTable {
     let id = 0;
 
     for (let i = 0; i < key.length; i++) {
-      id += key.charCodeAt(i) * 100;
+      id = (id * 31 + key.charCodeAt(i)) % this.size;
     }
-    return id % this.size;
+    return id;
   }
 }
 ```
