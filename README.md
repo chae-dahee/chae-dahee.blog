@@ -25,7 +25,7 @@
 | 스타일 | Tailwind CSS | CSS 토큰 기반 라이트/다크 테마 |
 | 데이터베이스 | PostgreSQL (Neon), Prisma | |
 | 인증 | Auth.js (next-auth) | GitHub OAuth |
-| 콘텐츠 | Markdown, gray-matter, remark(+gfm/html) | hast-util-sanitize로 정화 |
+| 콘텐츠 | Markdown, gray-matter, remark(+gfm), rehype | rehype-sanitize로 정화, rehype-highlight로 코드 하이라이팅 |
 | 그래픽·모션 | pixi.js, framer-motion | 픽셀 아트 랜딩 씬 |
 | 검증 | zod | 서버·클라이언트 공유 스키마 |
 | 배포 | Vercel | |
@@ -42,7 +42,7 @@
 	- 대댓글이 달린 댓글은 tombstone으로 유지
 	- DB 제약(`onDelete: Restrict`)이 부모의 hard delete를 차단
 - 🧼 **입력 정화**
-	- 렌더링 시 hast-util-sanitize로 HTML 정화
+	- 렌더링 시 rehype-sanitize로 HTML 정화
 	- 사용자 입력 기반 XSS 방지
 - ♻️ **공유 검증 스키마**
 	- zod 스키마와 상수를 서버 액션·클라이언트가 공유

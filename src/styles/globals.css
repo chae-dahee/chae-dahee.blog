@@ -137,22 +137,51 @@ body {
   margin-bottom: 1rem;
   color: var(--color-secondary);
 }
-.post-content code {
+.post-content :not(pre) > code {
   background-color: var(--color-surface);
   color: var(--color-accent);
   padding: 0.2rem 0.4rem;
-  border: 1px solid var(--color-muted);
   font-size: 0.875rem;
   font-family: var(--font-mono);
 }
 .post-content pre {
   background-color: var(--color-surface);
-  color: var(--color-accent);
   padding: 1rem;
   border: 1px solid var(--color-muted);
   overflow-x: auto;
   margin-bottom: 1rem;
+  font-size: 0.875rem;
   font-family: var(--font-mono);
+}
+
+/* Code syntax highlighting */
+.hljs-keyword,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-tag {
+  color: var(--color-syntax-keyword);
+}
+.hljs-string,
+.hljs-regexp {
+  color: var(--color-syntax-string);
+}
+.hljs-number,
+.hljs-literal,
+.hljs-built_in,
+.hljs-type {
+  color: var(--color-syntax-number);
+}
+.hljs-title,
+.hljs-attr,
+.hljs-attribute,
+.hljs-property,
+.hljs-selector-class,
+.hljs-selector-id {
+  color: var(--color-syntax-title);
+}
+.hljs-comment,
+.hljs-meta {
+  color: var(--color-syntax-comment);
 }
 .post-content ul,
 .post-content ol {

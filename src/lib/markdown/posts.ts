@@ -1,10 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import { defaultSchema } from "hast-util-sanitize";
+import rehypeHighlight from "rehype-highlight";
+import rehypeSanitize, { defaultSchema } from "rehype-sanitize";
+import rehypeStringify from "rehype-stringify";
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
-import remarkHtml from "remark-html";
+import remarkRehype from "remark-rehype";
 import { visit } from "unist-util-visit";
 import type { Heading, PhrasingContent, Root } from "mdast";
 import { CATEGORY_TREE } from "@/lib/constants";
@@ -195,7 +197,11 @@ function getRenderedPost(source: PostSource): RenderedPost {
     remark()
       .use(remarkGfm)
       .use(collectHeadings)
-      .use(remarkHtml, { sanitize: markdownSanitizeSchema })
+      .use(remarkRehype)
+      .use(rehypeSanitize, markdownSanitizeSchema)
+      // 정화 스키마가 hljs-* class를 제거하므로 정화 뒤에 실행한다.
+      .use(rehypeHighlight)
+      .use(rehypeStringify)
       .processSync(source.content)
   );
   const renderedPost = { html, toc, inlineTocId };
