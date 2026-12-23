@@ -16,7 +16,7 @@ export default function MainLayout({
     <div className="flex min-h-screen bg-[var(--color-bg)]">
       <Sidebar categories={categories} tags={tags} postCount={postCount} className="hidden md:flex" />
       <MobileBar categories={categories} tags={tags} postCount={postCount} />
-      <div className="flex-1 flex flex-col">
+      <div className="min-w-0 flex-1 flex flex-col">
         <main className="flex-1 p-4 pt-20 md:p-10 md:pt-10">
           {children}
         </main>
