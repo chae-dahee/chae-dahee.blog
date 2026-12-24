@@ -115,6 +115,7 @@ body {
 .post-content {
   line-height: 1.6;
   font-family: var(--font-sans);
+  overflow-wrap: break-word;
 }
 .post-content h1,
 .post-content h2,
@@ -152,6 +153,9 @@ body {
   margin-bottom: 1rem;
   font-size: 0.875rem;
   font-family: var(--font-mono);
+}
+.post-content .table-scroll {
+  overflow-x: auto;
 }
 
 /* Code syntax highlighting */
