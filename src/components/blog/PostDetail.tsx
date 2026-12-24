@@ -119,7 +119,7 @@ export default function PostDetail({
 
       <div className="flex gap-8">
         {/* 콘텐츠 */}
-        <article className="flex-1">
+        <article className="min-w-0 flex-1">
           <div className="bg-[var(--color-bg)] border-l-4 border-[var(--color-accent)] p-4 mb-6">
             <p className="text-[var(--color-secondary)] italic">{post.excerpt}</p>
           </div>
