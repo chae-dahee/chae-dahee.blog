@@ -17,6 +17,7 @@
     /* Font families */
     --font-sans: theme('fontFamily.sans');
     --font-mono: theme('fontFamily.mono');
+    --font-code: Menlo, Consolas, monospace;
 }
 
 /* Colors — Dark theme (applied via `.dark` class on <html>) */

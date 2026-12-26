@@ -137,12 +137,15 @@ body {
   margin-bottom: 1rem;
   color: var(--color-secondary);
 }
+.post-content code,
+.post-content pre {
+  font-family: var(--font-code);
+}
 .post-content :not(pre) > code {
   background-color: var(--color-surface);
   color: var(--color-accent);
   padding: 0.2rem 0.4rem;
   font-size: 0.875rem;
-  font-family: var(--font-mono);
 }
 .post-content pre {
   background-color: var(--color-surface);
@@ -151,7 +154,6 @@ body {
   overflow-x: auto;
   margin-bottom: 1rem;
   font-size: 0.875rem;
-  font-family: var(--font-mono);
 }
 
 /* Code syntax highlighting */
