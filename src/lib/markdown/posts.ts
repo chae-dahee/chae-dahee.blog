@@ -8,6 +8,7 @@ import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import remarkRehype from "remark-rehype";
 import { visit } from "unist-util-visit";
+import type { Root as HastRoot } from "hast";
 import type { Heading, PhrasingContent, Root } from "mdast";
 import { CATEGORY_TREE } from "@/lib/constants";
 import { isValidPostDate } from "@/lib/postDate";
@@ -157,6 +158,21 @@ function getMarkdownText(node: PhrasingContent): string {
   return "";
 }
 
+const wrapTables = () => (tree: HastRoot) => {
+  visit(tree, "element", (node, index, parent) => {
+    if (node.tagName !== "table" || !parent || index === undefined) {
+      return;
+    }
+
+    parent.children[index] = {
+      type: "element",
+      tagName: "div",
+      properties: { className: ["table-scroll"] },
+      children: [node],
+    };
+  });
+};
+
 function getRenderedPost(source: PostSource): RenderedPost {
   const cached = renderedPostCache.get(source.fileName);
 
@@ -199,7 +215,8 @@ function getRenderedPost(source: PostSource): RenderedPost {
       .use(collectHeadings)
       .use(remarkRehype)
       .use(rehypeSanitize, markdownSanitizeSchema)
-      // 정화 스키마가 hljs-* class를 제거하므로 정화 뒤에 실행한다.
+      // 정화하면 아래에서 붙이는 class가 제거되므로 순서를 유지한다.
+      .use(wrapTables)
       .use(rehypeHighlight)
       .use(rehypeStringify)
       .processSync(source.content)
