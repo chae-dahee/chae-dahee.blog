@@ -104,7 +104,7 @@ let b = 1;
 
 ## ❓ undefined VS null
 
-`undefined` : 변수가 선언되었지만 아직 데이터 값을 할당하지 않은 상태
+`undefined` : 변수가 초기화됐지만 데이터 값을 따로 할당하지 않았을 때 들어 있는 기본값
 
 JavaScript에서 기본적으로 빈 값은 `undefined` 상태이다.
 
